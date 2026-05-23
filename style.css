@@ -1,0 +1,130 @@
+:root {
+    --utama: #165DFF;
+    --sekunder: #36CFC9;
+    --gelap: #1D2129;
+    --abu: #86909C;
+    --terang: #F7F8FA;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--gelap);
+    line-height: 1.7;
+}
+
+.navbar {
+    padding: 1rem 0;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--utama) !important;
+}
+
+.navbar-brand span {
+    color: var(--sekunder);
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 0.3rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--utama) !important;
+}
+
+.hero {
+    padding-top: 80px;
+}
+
+.hero h1 span {
+    color: var(--utama);
+}
+
+.btn-primary-custom {
+    background-color: var(--utama);
+    color: #fff;
+    font-weight: 500;
+    padding: 0.6rem 1.8rem;
+    border-radius: 50px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: #0f4cd1;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(22, 93, 255, 0.2);
+}
+
+.btn-outline-custom {
+    border: 2px solid var(--utama);
+    color: var(--utama);
+    font-weight: 500;
+    padding: 0.6rem 1.8rem;
+    border-radius: 50px;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--utama);
+    color: #fff;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: 700;
+    color: var(--utama);
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 60px;
+    height: 3px;
+    background-color: var(--sekunder);
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 3px;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 1rem;
+}
+
+.gallery-item img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.form-control, .form-select {
+    padding: 0.7rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--utama);
+    box-shadow: 0 0 0 3px rgba(22, 93, 255, 0.1);
+}
